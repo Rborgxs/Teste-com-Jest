@@ -1,6 +1,6 @@
 function soma(a, b) {
   return a + b;
-} // COMENTÁRIO ADICIONADO (PULL REQUEST)
+}
 
 function subtracao(a, b) {
   return a - b;
